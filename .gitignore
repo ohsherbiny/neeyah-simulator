@@ -1,0 +1,5 @@
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+venv/

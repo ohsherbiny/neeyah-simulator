@@ -29,6 +29,7 @@ NAVY, AMBER, GREEN = "#1F3864", "#9C6500", "#2E7D32"
 
 
 # ----------------------------------------------------------------------------- inputs
+st.sidebar.caption("Unofficial test tool. Not affiliated with Neeyah.")
 st.sidebar.header("Inputs")
 st.sidebar.caption("Edit anything; everything recomputes live.")
 
@@ -84,6 +85,12 @@ df = build_year1(price, down, rent_rate, tax_rate, insurance, upkeep_rate, term)
 
 
 # ----------------------------------------------------------------------------- header + KPIs
+st.warning(
+    "**Unofficial test tool.** This is an independent experiment and is **not "
+    "affiliated with, endorsed by, or produced by Neeyah**. The numbers are rough "
+    "estimates, not financial, legal, or religious advice. Confirm all figures and "
+    "contract terms directly with the provider.",
+    icon="⚠️")
 st.title("Neeyah Payment Simulator, Year 1")
 st.caption(
     "Diminishing musharaka, month to month. Rent falls as you buy out Neeyah's share. "
